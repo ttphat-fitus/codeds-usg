@@ -1,8 +1,8 @@
 # LLM Usage Log
 
-Ghi lại những lần sử dụng LLM đáng kể theo yêu cầu môn học. Thành viên tự ghi chính xác công cụ, câu hỏi/yêu cầu, phần đã sử dụng và cách tự kiểm tra/chỉnh sửa. Không ghi rằng LLM tạo ra phân tích, kết quả, reflection hoặc code nếu điều đó không đúng.
+Record significant LLM use as required by the course. Each member should accurately document the tool, request, material used, and how they reviewed or revised the response. Do not claim that an LLM created analysis, results, reflections, or code unless that is accurate.
 
-| Ngày | Thành viên (MSSV) | Công cụ | Mục đích/yêu cầu | Đã sử dụng hoặc chỉnh sửa câu trả lời thế nào? |
+| Date | Team member (student ID) | Tool | Purpose/request | How the response was used or revised |
 |---|---|---|---|---|
 | 03/11 | `24127058` | `Chat GPT` | Hỏi về tổng quan đồ án và tham khảo cách thiết kế, phân chia công việc hợp lý cho các thành viên trong nhóm. | Dùng câu trả lời làm gợi ý ban đầu; đối chiếu với yêu cầu đồ án và điều chỉnh cách chia việc theo khối lượng, năng lực của từng thành viên. |
 | 05/11 | `24127485` | `OpenAI Codex (GPT-6)` | Hỗ trợ rà soát rubric/repo, triển khai helper và code tính toán/biểu đồ cho EDA Q1–Q5, sửa lỗi và chạy lại notebook. | Code và bảng/biểu đồ được tạo hoặc chỉnh sửa với hỗ trợ của Codex. |

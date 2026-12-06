@@ -20,10 +20,11 @@ def _as_text(value: object) -> str | None:
 
 
 def normalize_url_key(value: object) -> str | None:
-    """Normalize a URL for candidate matching by removing scheme and fragment.
+    """Build a candidate key that lowercases the host but preserves path/query case.
 
-    The host and path are lowercased to mirror the source dataset's URL-key
-    normalization. A single trailing slash is removed. Query strings are kept.
+    Scheme and fragment are omitted, the hostname is case-normalized, and one
+    trailing path slash is removed. Path and query values remain case-sensitive
+    because servers may treat differently cased values as distinct resources.
     This is a matching aid, not a claim that two URLs have identical behavior.
     """
     text = _as_text(value)
@@ -32,10 +33,10 @@ def normalize_url_key(value: object) -> str | None:
     candidate = text if "://" in text or text.startswith("//") else f"//{text}"
     parsed = urlsplit(candidate)
     host = parsed.netloc.lower().rstrip(".")
-    path = parsed.path.lower()
+    path = parsed.path
     if path != "/":
         path = path.rstrip("/")
-    query = parsed.query.lower()
+    query = parsed.query
     key = f"{host}{path}"
     if query:
         key = f"{key}?{query}"
