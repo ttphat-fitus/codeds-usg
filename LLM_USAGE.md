@@ -11,4 +11,4 @@ Ghi lại những lần sử dụng LLM đáng kể theo yêu cầu môn học. 
 | 20/11 | `24127058` | `OpenAI Codex (GPT-6)` | Chỉnh sửa các Q1, Q2 và code lại từ đầu| Codex hỗ  trợ code và giải thích |
 | 21/11 | `24127058` | `OpenAI Codex (GPT-6)` | Hỏi lại các khái niệm trong Q1/Q2 | LLM giải thích lại các phần thành viên chưa hiểu |
 | 29/11 | `24127115` | `Claude` | Hỗ trợ nâng cấp và sửa đổi câu hỏi ML, cùng với triển khai code tính toán/biểu đồ cho EDA Q3–Q4, sửa lỗi và chạy thử lại notebook. | Chỉnh sửa và nâng cấp câu hỏi trong notebook, thay đổi các phân tích và hình ảnh trong notebook. |
-| 10/12 | `24127115` | `Claude` | Hỗ trợ đọc hiểu và giải thích các câu hỏi notebook, phân tích câu trả lời trong báo cáo và giải thích thêm về các thuật ngữ chuyên môn. | Giúp hiểu rõ thêm về bài báo cáo và các phân tích hình ảnh được sử dụng trong bài báo. |
+| 5/12 | `24127115` | `Claude` | Hỗ trợ đọc hiểu và giải thích các câu hỏi notebook, phân tích câu trả lời trong báo cáo và giải thích thêm về các thuật ngữ chuyên môn. | Giúp hiểu rõ thêm về bài báo cáo và các phân tích hình ảnh được sử dụng trong bài báo. |
